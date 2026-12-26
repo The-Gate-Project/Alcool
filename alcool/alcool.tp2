@@ -52,7 +52,7 @@ LANGUAGE ~English (by Lollorian)~
 ~english~
 ~alcool/Tra/english/setup-alcool.tra~
 
-LANGUAGE ~Castellano (by ¿Quien si no?)~
+LANGUAGE ~Castellano (by Â¿Quien si no?)~
 ~castellano~
 ~alcool/Tra/castellano/setup-alcool.tra~
 
@@ -64,6 +64,9 @@ LANGUAGE ~German (by Niguno)~
 ~german~
 ~alcool/Tra/german/setup-alcool.tra~
 
+LANGUAGE ~Polish (by my_summertime, SoM Membress, part of CoB Clan)~
+~polish~
+~alcool/Tra/polish/setup-alcool.tra~
 
 // Main component
 BEGIN @0
